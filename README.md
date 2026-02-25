@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Vasudev Patil</h1>
+<h1 align="center">Hi 👋, I'm Siddharth Patil</h1>
 <h3 align="center">A passionate AI developer from India</h3>
 
 - 🌱 I’m currently learning **Python**
